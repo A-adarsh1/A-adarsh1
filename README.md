@@ -6,9 +6,8 @@
 
 <div align="center">
   <div align="center">
-  <a href="https://www.linkedin.com/in/aadarsh-chaudhary-73062236a/" style="margin-right: 8px;">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&style=for-the-badge" height="25" alt="LinkedIn" />
-  </a>
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&style=for-the-badge" href="https://www.linkedin.com/in/aadarsh-chaudhary-73062236a/" height="25" alt="LinkedIn" />
+  
   <a href="https://www.instagram.com/aadarshchaudhary04/">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&color=E4405F&style=for-the-badge" height="25" alt="Instagram" />
   </a>

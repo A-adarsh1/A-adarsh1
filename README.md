@@ -5,16 +5,15 @@
 ###
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/aadarsh-chaudhary/">
+  <div align="center">
+  <a href="https://www.linkedin.com/in/aadarsh-chaudhary-73062236a/">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&style=for-the-badge" height="25" alt="LinkedIn" />
   </a>
-  <a href="https://www.youtube.com/@aadarsh-chaudhary">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&color=FF0000&style=for-the-badge" height="25" alt="YouTube" />
-  </a>
-  <a href="https://twitter.com/aadarsh_chaudhary">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&color=1DA1F2&style=for-the-badge" height="25" alt="Twitter" />
+  <a href="https://www.instagram.com/aadarshchaudhary04/">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&color=E4405F&style=for-the-badge" height="25" alt="Instagram" />
   </a>
 </div>
+
 
 ###
 

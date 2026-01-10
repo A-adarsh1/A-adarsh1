@@ -41,18 +41,9 @@ I'm a Frontend Developer from Nepal passionate about building beautiful and inte
 
 ###
 
-<h3 align="left">🔥 My GitHub Stats</h3>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aadarsh-chaudhary&show_icons=true&theme=radical" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadarsh-chaudhary&layout=compact&theme=radical" alt="Top Languages" />
-</div>
-
-###
-
 <h3 align="left">💬 Let’s Connect</h3>
 
 <p align="left">
-Feel free to reach out via <a href="https://www.linkedin.com/in/aadarsh-chaudhary/">LinkedIn</a> or follow me on <a href="https://twitter.com/aadarsh_chaudhary">Twitter</a>!  
+Feel free to reach out via <a href="https://www.linkedin.com/in/aadarsh-chaudhary-73062236a/">LinkedIn</a> or follow me on <a href="https://instagram.com/aadarshchaudhary04">Instagram</a>!  
 Always happy to collaborate on cool projects 🚀
 </p>

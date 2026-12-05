@@ -9,7 +9,7 @@
 <h1 align="center">Hey there 👋, I’m Aadarsh!</h1>
 <h3 align="center">
   My Portfolio
-  <a href="https://aadarsh-dev.vercel.app" target="_blank">aadarsh-dev.vercel.app</a>
+  <a href="https://chaudharyaadarsh.com.np" target="_blank">chaudharyaadarsh.com.np</a>
 </h3>
 
 ##

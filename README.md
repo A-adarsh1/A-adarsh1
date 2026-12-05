@@ -50,6 +50,6 @@ I'm a Frontend Developer from Nepal passionate about building beautiful and inte
 <h3 align="left">💬 Let’s Connect</h3>
 
 <p align="left">
-Feel free to reach out via <a href="https://www.linkedin.com/in/aadarsh-chaudhary-73062236a/">LinkedIn</a> or follow me on <a href="https://instagram.com/aadarshchaudhary04">Instagram</a>!  
+Feel free to reach out via <a href="https://www.linkedin.com/in/chaudharyaadarsh/">LinkedIn</a> or follow me on <a href="https://instagram.com/aadarshchaudhary04">Instagram</a>!  
 Always happy to collaborate on cool projects 🚀
 </p>
